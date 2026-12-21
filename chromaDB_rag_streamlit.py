@@ -325,7 +325,7 @@ if page == "💬 질문하기":
                 st.caption(f"tokens: in {m['usage']['input']} / out {m['usage']['output']} "
                            f"/ total {m['usage']['total']}")
 
-    if q := st.chat_input("예) 결합도 순서 알려줘 / 2NF와 3NF 차이는?", disabled=col is None):
+    if q := st.chat_input("예) 시험과목을 알려줘?", disabled=col is None):
         st.session_state.messages.append({"role": "user", "content": q})
         with st.chat_message("user"):
             st.markdown(q)
